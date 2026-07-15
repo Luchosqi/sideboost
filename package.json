@@ -1,0 +1,16 @@
+{
+  "name": "sideboost",
+  "version": "1.0.0",
+  "description": "Dashboard de productividad para un segundo monitor: fondos configurables, control de Spotify y tareas",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron . --no-sandbox"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
